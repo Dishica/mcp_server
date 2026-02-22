@@ -1,0 +1,22 @@
+{
+  "name": "mcp-dashboard",
+  "version": "1.0.0",
+  "description": "UI Dashboard for MCP Servers Hackathon Project",
+  "main": "app.js",
+  "scripts": {
+    "start": "live-server ui-dashboard",
+    "dev": "live-server ui-dashboard --port=3000"
+  },
+  "keywords": [
+    "fastapi",
+    "dashboard",
+    "hackathon",
+    "frontend"
+  ],
+  "author": "Sreelakshmi",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MCP Servers Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🚀 MCP Servers Dashboard</h1>
+    <p class="subtitle">Intelligent query routing across multiple services</p>
+  </header>
+
+  <main>
+    <section class="controls">
+      <label for="query">🔍 What would you like to know?</label>
+      <div class="input-wrapper">
+        <input type="text" id="query" placeholder="Ask anything or enter a URL...">
+        <button id="micButton" class="mic-button" onclick="startVoiceInput()" title="Voice input">
+          🎤
+        </button>
+      </div>
+
+      <button onclick="runQuery()">Search</button>
+    </section>
+
+    <section class="results">
+      <h2>📊 Results</h2>
+      <div id="result">Your results will appear here...</div>
+    </section>
+  </main>
+
+  <footer>
+    <p>⚡ Powered by FastAPI • AI-Driven Service Routing</p>
+  </footer>
+
+  <script src="app.js?v=16"></script>
+</body>
+</html>
